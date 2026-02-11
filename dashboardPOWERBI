@@ -1,0 +1,90 @@
+This project analyzes multi-restaurant taco sales data to track:
+
+📈 Revenue trends
+
+🛒 Order behavior
+
+🌮 Menu preferences
+
+🚚 Delivery performance
+
+The dashboard provides actionable business insights using interactive visualizations and KPIs to support data-driven decision-making.
+
+Dashboard Structure
+
+The Power BI dashboard consists of 4 interactive pages:
+
+🏠 1. Home Page
+
+Overall KPIs (Total Revenue, Total Orders, Avg Order Value)
+
+Quick navigation buttons
+
+High-level performance summary
+
+📊 2. Sales Overview
+
+Revenue trends over time
+
+Orders by restaurant
+
+Monthly and daily performance analysis
+
+Bar and line charts for trend tracking
+
+🌮 3. Menu Analysis
+
+Top-selling menu items
+
+Category-wise sales distribution
+
+Item popularity vs revenue contribution
+
+Pie, donut, and stacked charts
+
+🚚 4. Delivery Analysis
+
+Average delivery time
+
+On-time vs delayed deliveries
+
+Delivery performance by restaurant
+
+Scatter and performance comparison charts
+
+🛠 Technical Implementation
+🔹 Data Cleaning & Transformation
+
+Removed null and inconsistent values
+
+Standardized date and category formats
+
+Created calculated columns and measures
+
+🔹 Data Modeling
+
+Established relationships between:
+
+Orders
+
+Restaurants
+
+Menu Items
+
+Delivery Data
+
+Optimized star schema model
+
+🔹 DAX Measures Created
+
+Examples:
+
+Total Revenue
+
+Total Orders
+
+Average Order Value
+
+Revenue Growth %
+
+Delivery Performance Rate
